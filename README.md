@@ -25,6 +25,8 @@ Bugs I found by fuzzing and fixed (with a regression test each) in forks of open
 - **[deepdiff](https://github.com/Viraj-Anand/deepdiff)**: 3 fixes (Delta insert into tuples, differing deques, `.tsv` delimiter).
 - **[spans](https://github.com/Viraj-Anand/spans)**, **[wirecheck](https://github.com/Viraj-Anand/wirecheck)**, **[orderly-set](https://github.com/Viraj-Anand/orderly-set)**, **[python_sparse_list](https://github.com/Viraj-Anand/python_sparse_list)**, **[expiringdict](https://github.com/Viraj-Anand/expiringdict)**, **[boltons](https://github.com/Viraj-Anand/boltons)**: 1 to 2 fixes each, including a quadratic slowdown in wirecheck.
 
+I also fixed 3 bugs (with regression tests) in a private portfolio-analytics project of mine: divide-by-zero and NaN results on empty or zero-cost holdings, and crashes on missing (`None`) values in the risk, benchmark and stress-test code.
+
 ## Find me
 
 [LinkedIn](https://linkedin.com/in/viraj-anand-119085241)
