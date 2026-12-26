@@ -25,6 +25,8 @@ Bugs I found by fuzzing and fixed (with a regression test each) in forks of open
 - **[deepdiff](https://github.com/Viraj-Anand/deepdiff)**: 3 fixes (Delta insert into tuples, differing deques, `.tsv` delimiter).
 - **[spans](https://github.com/Viraj-Anand/spans)**, **[wirecheck](https://github.com/Viraj-Anand/wirecheck)**, **[orderly-set](https://github.com/Viraj-Anand/orderly-set)**, **[python_sparse_list](https://github.com/Viraj-Anand/python_sparse_list)**, **[expiringdict](https://github.com/Viraj-Anand/expiringdict)**, **[boltons](https://github.com/Viraj-Anand/boltons)**: 1 to 2 fixes each, including a quadratic slowdown in wirecheck.
 
+I also have open pull requests on issues I claimed in other people's projects: [PayFlow](https://github.com/ankit-kumar-001/PayFlow/pull/23) (input bounds, stable ordering, accurate `Retry-After`), [PromptLint](https://github.com/study8677/PromptLint/pull/11) (order-independent similarity scores, multi-digit numbered lists), [portal-app](https://github.com/haseeb786-code/portal-app/pull/159) (late-submitted counts in daily summary, negated submission status, `*`/bullet/numbered rubric placeholders; [#160](https://github.com/haseeb786-code/portal-app/pull/160), [#161](https://github.com/haseeb786-code/portal-app/pull/161)) and [prd-maker](https://github.com/jcmaker/prd-maker/pull/80) (advisory for backticked assumption markers).
+
 I also fixed 3 bugs (with regression tests) in a private portfolio-analytics project of mine: divide-by-zero and NaN results on empty or zero-cost holdings, and crashes on missing (`None`) values in the risk, benchmark and stress-test code.
 
 ## Find me
