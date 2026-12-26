@@ -16,6 +16,15 @@ I work in decision analytics: getting business data into a shape where people ca
 - **[Amazon-ML-Challenge](https://github.com/Viraj-Anand/Amazon-ML-Challenge)**: our team's attempt at the Amazon ML Challenge: predicting a product's length with a small neural network. It scored 96.3 on the challenge's scoring formula, measured on a held-out part of the training data, with a median-by-type baseline to compare against.
 - **[Primates-Classifier](https://github.com/Viraj-Anand/Primates-Classifier)**: a TensorFlow/Keras image classifier for chimpanzees, gorillas and orangutans, with a leak-free train/validation/test split, tests and CI.
 
+## Open-source bug fixes
+
+Bugs I found by fuzzing and fixed (with a regression test each) in forks of open-source Python libraries: about 40 merged pull requests across these.
+
+- **[sysguard](https://github.com/Viraj-Anand/sysguard)**: 20 fixes to config parsing (ssh `Include` and quoted values) and threshold checks (NaN, bool and huge-number inputs).
+- **[flatdict](https://github.com/Viraj-Anand/flatdict)**: 5 fixes to `as_dict` crashes and recursion on nested lists.
+- **[deepdiff](https://github.com/Viraj-Anand/deepdiff)**: 3 fixes (Delta insert into tuples, differing deques, `.tsv` delimiter).
+- **[spans](https://github.com/Viraj-Anand/spans)**, **[wirecheck](https://github.com/Viraj-Anand/wirecheck)**, **[orderly-set](https://github.com/Viraj-Anand/orderly-set)**, **[python_sparse_list](https://github.com/Viraj-Anand/python_sparse_list)**, **[expiringdict](https://github.com/Viraj-Anand/expiringdict)**, **[boltons](https://github.com/Viraj-Anand/boltons)**: 1 to 2 fixes each, including a quadratic slowdown in wirecheck.
+
 ## Find me
 
 [LinkedIn](https://linkedin.com/in/viraj-anand-119085241)
